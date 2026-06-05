@@ -1,0 +1,89 @@
+{
+  "nav": {
+    "home": "Home",
+    "tools": "Tools",
+    "states": "States",
+    "blog": "Blog",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "headline": "Smart Agriculture Calculators for Indian Farmers",
+    "subheadline": "Calculate land area, fertilizer requirements, crop profits, irrigation needs and much more — free, fast, and accurate.",
+    "cta_primary": "Start Calculating",
+    "cta_secondary": "Explore Tools"
+  },
+  "announcement": "🌾 PM Kisan 20th Installment Released! Check your payment status now →",
+  "sections": {
+    "popular_tools": "Popular Agriculture Tools",
+    "popular_tools_desc": "Most used calculators and converters trusted by lakhs of farmers",
+    "state_tools": "State-Wise Agriculture Tools",
+    "state_tools_desc": "Land measurement units vary by state. Find your state-specific converters",
+    "govt_tools": "Government Scheme Tools",
+    "govt_tools_desc": "Check eligibility and calculate benefits for central government agriculture schemes",
+    "blog": "Agriculture Knowledge Hub",
+    "blog_desc": "Expert guides, crop tips, and scheme updates for Indian farmers",
+    "faq": "Frequently Asked Questions",
+    "trust": "Why Farmers Trust AgrCalcIndia",
+    "select_state": "Select Your State"
+  },
+  "trust": {
+    "tools_count": "100+ Agriculture Tools",
+    "states_count": "20 States Covered",
+    "languages_count": "9 Languages Supported",
+    "farmer_friendly": "Farmer Friendly",
+    "fast_calc": "Instant Results"
+  },
+  "tool": {
+    "formula": "Formula",
+    "example": "Worked Example",
+    "related_tools": "Related Tools",
+    "related_articles": "Related Articles",
+    "calculate": "Calculate",
+    "reset": "Reset",
+    "copy_result": "Copy Result",
+    "enter_value": "Enter value",
+    "result": "Result",
+    "from_unit": "From",
+    "to_unit": "To"
+  },
+  "faq_items": [
+    {
+      "q": "Are these calculators accurate?",
+      "a": "Yes. All calculators use verified conversion factors and formulas from ICAR, state agriculture departments, and international standards. Results are accurate to 6 decimal places."
+    },
+    {
+      "q": "Is AgrCalcIndia free to use?",
+      "a": "Yes, completely free. All tools, calculators, and state-specific converters are available at no cost. No registration or payment required."
+    },
+    {
+      "q": "Which languages are supported?",
+      "a": "AgrCalcIndia supports 9 languages: English, Hindi, Urdu, Bengali, Marathi, Gujarati, Punjabi, Tamil, and Telugu. Use the language switcher in the header."
+    },
+    {
+      "q": "Why does bigha size differ by state?",
+      "a": "Bigha is a traditional unit that was never standardized nationally. UP Bigha, Bihar Bigha, and Bengal Bigha are all different sizes. Use our state-specific converters for accuracy."
+    },
+    {
+      "q": "How do I use state-specific tools?",
+      "a": "Click on your state from the State Selector on the homepage, or navigate to States in the menu. Each state page lists all local land units and available converters."
+    },
+    {
+      "q": "Can I use these tools offline?",
+      "a": "Currently, AgrCalcIndia requires an internet connection. We are working on a Progressive Web App (PWA) version for offline use. Stay tuned."
+    }
+  ],
+  "footer": {
+    "description": "India's most comprehensive agriculture calculators and farming tools platform. Free, accurate, and available in 9 languages for every Indian farmer.",
+    "quick_links": "Quick Links",
+    "categories": "Tool Categories",
+    "contact_us": "Contact Us",
+    "copyright": "© 2024 AgrCalcIndia. All rights reserved.",
+    "disclaimer": "For informational purposes only. Consult your local agriculture officer for official advice."
+  },
+  "meta": {
+    "site_name": "AgrCalcIndia",
+    "default_title": "AgrCalcIndia — Smart Agriculture Calculators for Indian Farmers",
+    "default_desc": "Free agriculture calculators, land converters, crop profit tools, and government scheme checkers. Available in 9 languages for all Indian states."
+  }
+}

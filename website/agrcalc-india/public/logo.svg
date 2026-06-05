@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" fill="none">
+  <!-- Icon mark -->
+  <rect width="40" height="40" x="0" y="4" rx="10" fill="#2E7D32"/>
+  <path d="M20 10C20 10 12 14.5 12 22C12 26.4 15.6 30 20 30C24.4 30 28 26.4 28 22C28 14.5 20 10 20 10Z" fill="#4CAF50"/>
+  <path d="M20 13V30M15.5 18L20 13L24.5 18" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="12" y="31" width="16" height="3" rx="1.5" fill="#FF9800"/>
+  <!-- Wordmark -->
+  <text x="52" y="22" font-family="Inter, -apple-system, sans-serif" font-size="17" font-weight="800" fill="#212121" letter-spacing="-0.3">AgriCalc</text>
+  <text x="52" y="38" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#2E7D32" letter-spacing="0.5">INDIA</text>
+  <!-- Accent dot on INDIA -->
+  <circle cx="145" cy="36" r="3" fill="#FF9800"/>
+</svg>

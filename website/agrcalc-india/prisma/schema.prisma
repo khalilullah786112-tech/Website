@@ -1,0 +1,112 @@
+// ─── Prisma Schema — AgrCalcIndia ──────────────────────────────────────────
+// Dev: SQLite (works without any setup)
+// Production: Switch to PostgreSQL — see DEPLOYMENT.md
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  passwordHash String
+  role         String    @default("admin")
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  articles     Article[]
+}
+
+model Category {
+  id          String    @id @default(cuid())
+  name        String
+  slug        String    @unique
+  description String?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  articles    Article[]
+}
+
+model Tag {
+  id        String       @id @default(cuid())
+  name      String       @unique
+  slug      String       @unique
+  createdAt DateTime     @default(now())
+  articles  ArticleTag[]
+}
+
+model Article {
+  id             String       @id @default(cuid())
+  title          String
+  slug           String       @unique
+  content        String
+  excerpt        String?
+  featuredImage  String?
+  imageAlt       String?
+  categoryId     String?
+  authorId       String?
+  status         String       @default("draft") // draft | published | scheduled
+  publishAt      DateTime?
+  metaTitle      String?
+  metaDesc       String?
+  focusKeyword   String?
+  readTime       Int?         @default(5)
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+  category       Category?    @relation(fields: [categoryId], references: [id])
+  author         User?        @relation(fields: [authorId], references: [id])
+  tags           ArticleTag[]
+  faqs           Faq[]
+}
+
+model ArticleTag {
+  articleId String
+  tagId     String
+  article   Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  tag       Tag     @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([articleId, tagId])
+}
+
+model Faq {
+  id        String   @id @default(cuid())
+  articleId String?
+  question  String
+  answer    String
+  order     Int      @default(0)
+  pageType  String?  // tool | state | general
+  pageSlug  String?
+  article   Article? @relation(fields: [articleId], references: [id], onDelete: Cascade)
+}
+
+model Image {
+  id         String   @id @default(cuid())
+  filename   String
+  url        String
+  altText    String?
+  folder     String   @default("gallery") // articles | tools | states | gallery
+  fileSize   Int?
+  width      Int?
+  height     Int?
+  mimeType   String?
+  uploadedAt DateTime @default(now())
+}
+
+model SeoMetadata {
+  id           String   @id @default(cuid())
+  pageType     String   // tool | state | article | page
+  pageSlug     String
+  language     String   @default("en")
+  metaTitle    String?
+  metaDesc     String?
+  focusKeyword String?
+  ogImage      String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@unique([pageType, pageSlug, language])
+}
